@@ -3,28 +3,28 @@
 class Varis < Formula
   desc "Publish services that AI agents discover and pay to use"
   homepage "https://github.com/usevaris/varis-cli"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/usevaris/varis-cli/releases/download/v1.1.0/varis-darwin-arm64.tar.gz"
-      sha256 "b72095c32df0190587517429309a571d5b752087785191c577805ced04c69367"
+      url "https://github.com/usevaris/varis-cli/releases/download/v1.2.0/varis-darwin-arm64.tar.gz"
+      sha256 "0969627fb20ac208ac08874301ab2a30bd6acc40e145be9f3beb083e5e4811ea"
     end
     on_intel do
-      url "https://github.com/usevaris/varis-cli/releases/download/v1.1.0/varis-darwin-x64.tar.gz"
-      sha256 "a55c310f40d9d6152abd087ec8aa00d8b2af76352bc2cd8bae63cf05cfa9120e"
+      url "https://github.com/usevaris/varis-cli/releases/download/v1.2.0/varis-darwin-x64.tar.gz"
+      sha256 "db82f7f296714ff879317c98c0d99765d469dd9a3649e4a27016d5f08b82a38a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/usevaris/varis-cli/releases/download/v1.1.0/varis-linux-arm64.tar.gz"
-      sha256 "f697823ce5b3133ef5e1173ada8cc0c1d4365027c092f35d1574a9d11ffc0f55"
+      url "https://github.com/usevaris/varis-cli/releases/download/v1.2.0/varis-linux-arm64.tar.gz"
+      sha256 "5040151c9a85b9c73ff9a7dee3a0c3fa378c188dca40945ab1dcfe454523602f"
     end
     on_intel do
-      url "https://github.com/usevaris/varis-cli/releases/download/v1.1.0/varis-linux-x64.tar.gz"
-      sha256 "dc5f0238fd9f0bbfba8fb10061c939e3e1bc9b48b7cd1ab2d73fd2005f7be4bc"
+      url "https://github.com/usevaris/varis-cli/releases/download/v1.2.0/varis-linux-x64.tar.gz"
+      sha256 "2a66d74d0c862fffe40e51be6474dc65de4153d5987047673fa19844f4bc7564"
     end
   end
 
